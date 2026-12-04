@@ -137,6 +137,9 @@
 }
 .splitSection--imageRight { grid-template-columns: 6fr 5fr; }
 .splitSection--imageRight .splitImg { order: 2; }
+.splitSection--textOnly { grid-template-columns: minmax(0, 940px); justify-content: center; }
+.section-tertiary .splitText h2,
+.section-tertiary .splitText p { color: #fff; }
 .splitSection.isLast { padding-bottom: 0; }
 .splitImg {
     width: 100%;
