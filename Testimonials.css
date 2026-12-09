@@ -1,0 +1,186 @@
+/* ==========================================================
+   Refined Care Services - Testimonials page
+   Loaded after Home.css and InnerPages.css (uses their variables
+   and the shared header / footer / banner / split-section styles).
+   Same breakpoints: 1200 / 992 / 768 / 576 / 380.
+   ========================================================== */
+
+/* ---------- client testimonial slider (purple band) ---------- */
+.testimonialSlider {
+    position: relative;
+    padding-block: var(--section-spacing);
+    color: #fff;
+    background: linear-gradient(63deg, #4f4f98 0%, #41418b 45%, #212175 100%);
+    overflow: hidden;
+}
+.testimonialSlider::before,
+.testimonialSlider::after {             /* soft decorative glow */
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    background: rgba(255, 255, 255, .05);
+}
+.testimonialSlider::before { width: 420px; height: 420px; top: -180px; left: -120px; }
+.testimonialSlider::after  { width: 520px; height: 520px; bottom: -260px; right: -140px; }
+
+.testimonialSlider .container { position: relative; z-index: 1; }
+.pageContent .testimonialSlider-heading {
+    margin: 0 0 3rem;
+    text-align: center;
+    color: #fff;
+}
+
+.tSlides { display: grid; max-width: 920px; margin-inline: auto; }
+.tSlide {
+    grid-area: 1 / 1;                   /* all slides share one cell, so the box is as tall as the longest quote */
+    margin: 0;
+    padding-inline: clamp(0px, 4vw, 56px);
+    display: flex;                      /* shorter quotes sit in the middle of the shared box */
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .5s ease, visibility .5s;
+}
+.tSlide.is-active { opacity: 1; visibility: visible; }
+
+.tQuoteMark {
+    display: block;
+    height: 6.4rem;
+    font-family: var(--sdg-font-secondary);
+    font-size: 12rem;
+    line-height: 1;
+    color: var(--color-secondary);
+    user-select: none;
+}
+.tSlide blockquote { margin: 0; }
+.pageContent .tSlide blockquote p {
+    margin-bottom: 1.4rem;
+    font-family: var(--sdg-font-secondary);
+    font-size: clamp(1.8rem, 2vw, 2.4rem);
+    line-height: 1.6;
+    font-weight: 400;
+    text-align: center;
+    color: #fff;
+}
+.tSlide figcaption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.4rem;
+    margin-top: 3rem;
+}
+.tAvatar {
+    flex: 0 0 auto;
+    display: grid;
+    place-items: center;
+    width: 5.2rem; height: 5.2rem;
+    border-radius: 50%;
+    font-family: var(--sdg-font-secondary);
+    font-size: 2rem;
+    letter-spacing: .02em;
+    color: #fff;
+    background: var(--color-secondary-dark);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, .25);
+}
+.tName { font-size: 1.8rem; font-weight: 600; letter-spacing: .02em; }
+
+/* controls */
+.tControls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.2rem;
+    margin-top: 4rem;
+}
+.tBtn {
+    display: grid;
+    place-items: center;
+    width: 4.6rem; height: 4.6rem;
+    padding: 0;
+    color: #fff;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, .6);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: .3s ease;
+}
+.tBtn:hover { color: var(--color-primary-dark); background: #fff; border-color: #fff; }
+.tBtn svg { width: 1.8rem; height: 1.8rem; }
+.tDots { display: flex; gap: 1rem; }
+.tDot {
+    width: 1rem; height: 1rem;
+    padding: 0;
+    border: 0;
+    border-radius: 1rem;
+    background: rgba(255, 255, 255, .4);
+    cursor: pointer;
+    transition: width .3s ease, background .3s ease;
+}
+.tDot[aria-current="true"] { width: 2.8rem; background: var(--color-secondary); }
+.tBtn:focus-visible, .tDot:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+/* without JavaScript: show every quote, stacked */
+html:not(.js) .tSlides { display: block; }
+html:not(.js) .tSlide { opacity: 1; visibility: visible; margin-bottom: 4rem; }
+html:not(.js) .tControls { display: none; }
+
+/* ---------- "from our team" ---------- */
+.teamQuote {
+    position: relative;
+    margin: 0;
+    padding: 5.6rem 3rem 3rem 3.6rem;
+    background: #fff;
+    border-left: 5px solid var(--color-secondary);
+    border-radius: 0 8px 8px 0;
+    box-shadow: rgba(0, 0, 0, .19) 0 10px 20px, rgba(0, 0, 0, .23) 0 6px 6px;
+}
+.teamQuote .tQuoteMark { position: absolute; top: 1rem; left: 1.4rem; height: 4rem; font-size: 8rem; opacity: .5; }
+.teamQuote blockquote { margin: 0; position: relative; }
+.pageContent .teamQuote blockquote p { font-size: 1.8rem; font-weight: 300; }
+.teamQuote figcaption { display: flex; align-items: center; gap: 1.2rem; margin-top: 2.4rem; }
+.teamQuote .tAvatar { box-shadow: none; }
+.teamQuote .tName { color: var(--color-primary-dark); }
+.tBadge {
+    display: inline-block;
+    padding: .3rem 1.2rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--color-primary);
+    border-radius: 2rem;
+}
+
+/* ==========================================================
+   Responsive
+   ========================================================== */
+@media (max-width: 1199.98px) {
+    .tQuoteMark { font-size: 10rem; height: 5.4rem; }
+}
+
+@media (max-width: 991.98px) {
+    .tSlide { padding-inline: 0; }
+    .teamQuote { padding: 5.4rem 2.4rem 2.4rem 2.8rem; }
+}
+
+@media (max-width: 767.98px) {
+    .tControls { margin-top: 3rem; gap: 1.6rem; }
+    .tSlide figcaption { margin-top: 2.4rem; }
+}
+
+@media (max-width: 575.98px) {
+    .tQuoteMark { font-size: 8rem; height: 4.2rem; }
+    .tAvatar { width: 4.4rem; height: 4.4rem; font-size: 1.7rem; }
+    .tName { font-size: 1.6rem; }
+    .tBtn { width: 4.2rem; height: 4.2rem; }
+    .teamQuote { padding: 5rem 1.8rem 2rem 2rem; }
+    .pageContent .teamQuote blockquote p { font-size: 1.7rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tSlide, .tDot, .tBtn { transition: none; }
+}
