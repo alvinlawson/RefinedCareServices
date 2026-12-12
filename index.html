@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700&display=swap">
     <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="InnerPages.css">
-    <link rel="stylesheet" href="Testimonials.css">
+    <link rel="stylesheet" href="testimonials.css">
 </head>
 <body id="top">
     <a class="skipLink" href="#mainContent">Skip to content</a>
@@ -58,19 +58,21 @@
 
     <!-- ===== Hero banner ===== -->
     <section class="siteBanner" aria-label="Welcome">
-        <div class="innerBanner-image" style="background-image: url('./Resources/callout_slide_home_01.webp')"></div>
+        <div class="innerBanner-image is-active" aria-hidden="true" style="background-image: url('./Resources/callout_slide_home_01_02.jpeg')"></div>
+        <div class="innerBanner-image" aria-hidden="true" style="background-image: url('./Resources/callout_slide_home_01_03.jpeg')"></div>
+        <div class="innerBanner-image" aria-hidden="true" style="background-image: url('./Resources/callout_slide_home_01_04.jpeg')"></div>
+        <div class="innerBanner-image" aria-hidden="true" style="background-image: url('./Resources/callout_slide_home_01_05.jpeg')"></div>
         <!-- <div class="container siteBanner-text-container">
             <p>Devoted to delivering Care to you.</p>
         </div> -->
         <div class="container innerBanner-text-container">
             <p>Devoted to delivering Care to you.</p>
         </div>
-        <div class="bannerDots" role="tablist" aria-label="Banner slides">
-            <button type="button" aria-label="Slide 1"></button>
-            <button type="button" aria-label="Slide 2"></button>
-            <button type="button" aria-label="Slide 3" class="active"></button>
-            <button type="button" aria-label="Slide 4"></button>
-            <button type="button" aria-label="Slide 5"></button>
+        <div class="bannerDots" role="group" aria-label="Banner slides">
+            <button type="button" class="active" aria-label="Show slide 1" aria-current="true"></button>
+            <button type="button" aria-label="Show slide 2" aria-current="false"></button>
+            <button type="button" aria-label="Show slide 3" aria-current="false"></button>
+            <button type="button" aria-label="Show slide 4" aria-current="false"></button>
         </div>
     </section>
 
@@ -151,112 +153,119 @@
         </section>
 
         <!-- Privacy & dignity (purple band) -->
-        <div class="section-tertiary">
+        <div class="section-secondary">
             <section id="clientAndCarerSection" class="container section-tertiary-container">
                 <div class="section-tertiary-text-container">
-                    <h2 class="section-tertiary-header">care that maintains privacy &amp; dignity.</h2>
+                    <h2 class="section-primary-header">care that maintains privacy &amp; dignity.</h2>
                     <p class="section-secondary-header">We approach care from a holistic point of view.</p>
-                    <p class="section-tertiary-text">We believe that each of our clients is special in their individuality with their unique personality, perspectives, life experiences and desires. We put our clients at the centre of all care activities where they have autonomy in every aspect of care planning. We are dedicated to providing 24/7 care services with a tailored care pathway that recognises your dignity, privacy and independent choices.</p>
-                    <p class="section-tertiary-text">Your wellbeing is always our priority.</p>
+                    <p class="section-primary-text">We believe that each of our clients is special in their individuality with their unique personality, perspectives, life experiences and desires. We put our clients at the centre of all care activities where they have autonomy in every aspect of care planning. We are dedicated to providing 24/7 care services with a tailored care pathway that recognises your dignity, privacy and independent choices.</p>
+                    <p class="section-primary-text">Your wellbeing is always our priority.</p>
                 </div>
-                <div class="section-tertiary-img-container">
+                <!-- <div class="section-tertiary-img-container">
                     <img src="./Resources/client_and_carer.webp" loading="lazy" alt="Carer and client sharing a moment">
-                </div>
+                </div> -->
+
             </section>
         </div>
-        <div id="mainContent" class="pageContent">
+            <div id="mainContent" class="pageContent">
 
-            <div class="container pageTitle">
-                <h1>Testimonials</h1>
-            </div>
-
-            <section class="container introSection">
-                <div class="introSection-inner">
-                    <p>Every person and family we support is different, and so is every carer on our team. Here is what some of them have told us about Refined Care Services.</p>
+                <div class="container pageTitle">
+                    <h1>Testimonials</h1>
                 </div>
-            </section>
 
-            <!-- Client testimonials -->
-            <section class="testimonialSlider" aria-roledescription="carousel" aria-label="Client testimonials" data-t-slider>
-                <div class="container">
-                    <h2 class="testimonialSlider-heading">What our clients say</h2>
-                    <div class="tSlides" aria-live="polite">
-                        <figure class="tSlide is-active" role="group" aria-roledescription="slide" aria-label="1 of 3">
-                            <span class="tQuoteMark" aria-hidden="true">“</span>
-                            <blockquote>
-                                    <p>I would like to thank Refined Care Services and especially the manager Susana for her professionalism and understanding. I Commend the kindness in which she approached and acts on my concerns. She is always ready to answer my queries and is honest in her communication.</p>
-                            </blockquote>
-                            <figcaption>
-                                <span class="tAvatar" aria-hidden="true">RA</span>
-                                <span class="tName">Rose A.</span>
-                            </figcaption>
-                        </figure>
-                        <figure class="tSlide" role="group" aria-roledescription="slide" aria-label="2 of 3">
-                            <span class="tQuoteMark" aria-hidden="true">“</span>
-                            <blockquote>
-                                    <p>Refined Care Services provided excellent care for my dad who had a hip surgery after a fall. The staff are efficient, knowledgeable and caring.</p>
-                            </blockquote>
-                            <figcaption>
-                                <span class="tAvatar" aria-hidden="true">MW</span>
-                                <span class="tName">Marijke W.</span>
-                            </figcaption>
-                        </figure>
-                        <figure class="tSlide" role="group" aria-roledescription="slide" aria-label="3 of 3">
-                            <span class="tQuoteMark" aria-hidden="true">“</span>
-                            <blockquote>
-                                    <p>My Husband who has Parkinson’s disease received excellent standard of care from Susan and her team of carers.</p>
-                                    <p>Prior to that we were under another care provider, and due to inconsistencies and lack of communication switched to Refined Care Services.</p>
-                                    <p>They came to our house, a thorough assessment was done of my husband, followed by a care plan that covers my husband’s care needs.</p>
-                                    <p>We are happy with the care that is being provided, we have more regular staff and timed visits.</p>
-                            </blockquote>
-                            <figcaption>
-                                <span class="tAvatar" aria-hidden="true">MB</span>
-                                <span class="tName">Margaret B.</span>
-                            </figcaption>
-                        </figure>
+                <section class="container introSection">
+                    <div class="introSection-inner">
+                        <p>Every person and family we support is different, and so is every carer on our team. Here is what some of them have told us about Refined Care Services.</p>
                     </div>
-                    <div class="tControls">
-                        <button class="tBtn" type="button" data-t-prev aria-label="Previous testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
-                        <div class="tDots">
-                            <button class="tDot" type="button" aria-label="Show testimonial 1" aria-current="true"></button>
-                            <button class="tDot" type="button" aria-label="Show testimonial 2"></button>
-                            <button class="tDot" type="button" aria-label="Show testimonial 3"></button>
+                </section>
+
+                <!-- Client testimonials -->
+                <section class="testimonialSlider" aria-roledescription="carousel" aria-label="Client testimonials" data-t-slider>
+                    <div class="container">
+                        <h2 class="testimonialSlider-heading">What our clients say</h2>
+                        <div class="tSlides" aria-live="polite">
+                            <figure class="tSlide is-active" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                                <span class="tQuoteMark" aria-hidden="true">“</span>
+                                <blockquote>
+                                        <p>I would like to thank Refined Care Services and especially the manager Susana for her professionalism and understanding. I Commend the kindness in which she approached and acts on my concerns. She is always ready to answer my queries and is honest in her communication.</p>
+                                </blockquote>
+                                <figcaption>
+                                    <span class="tAvatar" aria-hidden="true">RA</span>
+                                    <span class="tName">Rose A.</span>
+                                </figcaption>
+                            </figure>
+                            <figure class="tSlide" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                                <span class="tQuoteMark" aria-hidden="true">“</span>
+                                <blockquote>
+                                        <p>Refined Care Services provided excellent care for my dad who had a hip surgery after a fall. The staff are efficient, knowledgeable and caring.</p>
+                                </blockquote>
+                                <figcaption>
+                                    <span class="tAvatar" aria-hidden="true">MW</span>
+                                    <span class="tName">Marijke W.</span>
+                                </figcaption>
+                            </figure>
+                            <figure class="tSlide" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                                <span class="tQuoteMark" aria-hidden="true">“</span>
+                                <blockquote>
+                                        <p>My Husband who has Parkinson’s disease received excellent standard of care from Susan and her team of carers.</p>
+                                        <p>Prior to that we were under another care provider, and due to inconsistencies and lack of communication switched to Refined Care Services.</p>
+                                        <p>They came to our house, a thorough assessment was done of my husband, followed by a care plan that covers my husband’s care needs.</p>
+                                        <p>We are happy with the care that is being provided, we have more regular staff and timed visits.</p>
+                                </blockquote>
+                                <figcaption>
+                                    <span class="tAvatar" aria-hidden="true">MB</span>
+                                    <span class="tName">Margaret B.</span>
+                                </figcaption>
+                            </figure>
                         </div>
-                        <button class="tBtn" type="button" data-t-next aria-label="Next testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                        <div class="tControls">
+                            <button class="tBtn" type="button" data-t-prev aria-label="Previous testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+                            <div class="tDots">
+                                <button class="tDot" type="button" aria-label="Show testimonial 1" aria-current="true"></button>
+                                <button class="tDot" type="button" aria-label="Show testimonial 2"></button>
+                                <button class="tDot" type="button" aria-label="Show testimonial 3"></button>
+                            </div>
+                            <button class="tBtn" type="button" data-t-next aria-label="Next testimonial"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+                        </div>
                     </div>
-                </div>
-            </section>
+                </section>
 
-            <!-- Team testimonial -->
-            <div class="teamSection" style="padding-top: var(--section-spacing);">
-            <section class="container splitSection isLast">
-                <div class="splitImg box-shadow">
-                    <img src="./Resources/carer_home_visit.webp" width="526" height="550" loading="lazy" alt="A Refined Care Services carer on a home visit">
+                <!-- Team testimonial -->
+                <div class="teamSection" style="padding-top: var(--section-spacing);">
+                <section class="container splitSection isLast">
+                    <div class="splitImg box-shadow">
+                        <img src="./Resources/carer_home_visit.webp" width="526" height="550" loading="lazy" alt="A Refined Care Services carer on a home visit">
+                    </div>
+                    <div class="splitText">
+                        <h2>From our team</h2>
+                        <figure class="teamQuote">
+                            <span class="tQuoteMark" aria-hidden="true">“</span>
+                            <blockquote>
+                                <p>I have been working for Refined Care Services for a while and I am proud to be part of the team.</p>
+                                <p>There is a culture of open communication from the management to the staff. I feel heard and supported.</p>
+                            </blockquote>
+                            <figcaption>
+                                <span class="tAvatar" aria-hidden="true">A</span>
+                                <span class="tName">Anna</span>
+                                <span class="tBadge">Carer</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+                </section>
                 </div>
-                <div class="splitText">
-                    <h2>From our team</h2>
-                    <figure class="teamQuote">
-                        <span class="tQuoteMark" aria-hidden="true">“</span>
-                        <blockquote>
-                            <p>I have been working for Refined Care Services for a while and I am proud to be part of the team.</p>
-                            <p>There is a culture of open communication from the management to the staff. I feel heard and supported.</p>
-                        </blockquote>
-                        <figcaption>
-                            <span class="tAvatar" aria-hidden="true">A</span>
-                            <span class="tName">Anna</span>
-                            <span class="tBadge">Carer</span>
-                        </figcaption>
-                    </figure>
-                </div>
-            </section>
             </div>
-        </div>
     </main>
 
     <!-- ===== Contact ===== -->
     <section id="contact" class="container contact-us">
         <div class="locationMap">
-            <img src="./Resources/location_map.png" width="546" height="570" loading="lazy" alt="Map showing Refined Care Services, Mount Pleasant Road, Dartford">
+            <iframe
+                src="https://www.google.com/maps?q=Temple+Hill+Square,+DA1+5HY&output=embed"
+                title="Google Map showing Temple Hill Square DA1 5HY"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+            </iframe>
         </div>
 
         <div class="contact-us-info">
@@ -344,9 +353,9 @@
                 <div>
                     <h5>Contact Us</h5>
                     <p><strong>Refined Care Services</strong></p>
-                    <p>60, Mount Pleasant Road,<br>Dartford,<br>Kent,<br>DA1 1TH</p>
-                    <p>Tel 1: <a href="tel:01322879465">01322 879465</a></p>
-                    <p>Tel 2: <a href="tel:01322879465">07845 867944</a></p>
+                    <p>Temple Hill Square DA1 5HY</p>
+                    <p class="footerPhone"><span>Phone:</span><a href="tel:01322879465">01322 879465</a></p>
+                    <p class="footerPhone"><span>Mobile:</span><a href="tel:07845867944">07845 867944</a></p>
                     <p>Email: <a href="mailto:info@refined-care-services.co.uk">Click to email</a></p>
                 </div>
             </div>
@@ -377,5 +386,6 @@
     </div>
 
     <script src="js/site.js"></script>
+    <script src="js/testimonials.js"></script>
 </body>
 </html>

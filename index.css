@@ -198,6 +198,12 @@ a { color: inherit; }
     background: linear-gradient(115deg, #5650a0 0%, #4c4698 38%, #38337f 68%, #1f1b6a 100%);
     color: #fff;
 }
+.siteBanner .innerBanner-image {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .8s ease;
+}
+.siteBanner .innerBanner-image.is-active { opacity: 1; }
 .siteBanner-text-container {
     padding-bottom: 18px;
     font-family: var(--sdg-font-secondary);
@@ -257,6 +263,10 @@ a { color: inherit; }
     transition: height .25s ease, background .25s ease;
 }
 .bannerDots button.active { height: 15px; background: #ee0a2f; }
+
+@media (prefers-reduced-motion: reduce) {
+    .siteBanner .innerBanner-image { transition: none; }
+}
 
 /* ---------- page title ---------- */
 .pageHeader-container { text-align: center; padding-top: 75px; }
@@ -323,7 +333,7 @@ a { color: inherit; }
 }
 
 /* ---------- care services (light band) ---------- */
-.section-secondary { background: #f4f4f4; margin-bottom: 40px; }
+.section-secondary { background: #fff; margin-bottom: 40px; }
 .section-secondary-container {
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -406,6 +416,11 @@ a { color: inherit; }
     align-items: stretch;
     gap: 3rem;
 }
+#clientAndCarerSection { grid-template-columns: 1fr; }
+#clientAndCarerSection .section-tertiary-text-container {
+    max-width: 900px;
+    margin-inline: auto;
+}
 .section-tertiary-text-container { padding: 75px 30px; }
 .section-tertiary-header {
     font-family: var(--sdg-font-secondary);
@@ -440,6 +455,7 @@ a { color: inherit; }
 }
 .locationMap { border-radius: 4px; overflow: hidden; }
 .locationMap img { display: block; width: 100%; height: auto; }
+.locationMap iframe { display: block; width: 100%; height: 570px; border: 0; }
 
 .contact-us-info { display: flex; flex-direction: column; min-width: 0; padding-top: 3.6rem; }
 .contact-us-header-container {
@@ -580,6 +596,8 @@ footer {
 }
 .footerInfoContainer ul { list-style: none; margin: 0; padding: 0; font-weight: 300; line-height: 2.3rem; }
 .footerInfoContainer p { font-weight: 300; line-height: 2.3rem; }
+.footerPhone { display: flex; gap: .5rem; }
+.footerPhone span { flex: 0 0 7rem; }
 .footerInfoContainer strong { font-weight: 600; }
 footer a { color: #fff; text-decoration: none; }
 footer a:hover { text-decoration: underline; }
@@ -767,6 +785,7 @@ footer a:hover { text-decoration: underline; }
     .contact-us { grid-template-columns: 1fr; gap: 0; padding-block: 44px; }
     .locationMap { margin-bottom: 2.4rem; }
     .locationMap img { height: 340px; object-fit: cover; }
+    .locationMap iframe { height: 340px; }
     .contact-us-info { padding-top: 0; }
 
     .footnote-container { flex-direction: column; text-align: center; }

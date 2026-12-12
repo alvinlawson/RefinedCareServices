@@ -35,14 +35,65 @@
         });
     }
 
-    /* home hero dots */
-    var dots = document.querySelectorAll('.bannerDots button');
-    dots.forEach(function (d) {
-        d.addEventListener('click', function () {
-            dots.forEach(function (x) { x.classList.remove('active'); });
-            d.classList.add('active');
+    /* home hero slideshow */
+    var banner = document.querySelector('.siteBanner');
+    var slides = banner ? Array.prototype.slice.call(banner.querySelectorAll('.innerBanner-image')) : [];
+    var dots = banner ? Array.prototype.slice.call(banner.querySelectorAll('.bannerDots button')) : [];
+
+    if (slides.length > 1 && slides.length === dots.length) {
+        var activeSlide = 0;
+        var slideTimer = null;
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        function showSlide(index) {
+            activeSlide = (index + slides.length) % slides.length;
+            slides.forEach(function (slide, i) {
+                slide.classList.toggle('is-active', i === activeSlide);
+            });
+            dots.forEach(function (dot, i) {
+                var active = i === activeSlide;
+                dot.classList.toggle('active', active);
+                dot.setAttribute('aria-current', active ? 'true' : 'false');
+            });
+        }
+
+        function stopSlideshow() {
+            if (slideTimer !== null) {
+                window.clearInterval(slideTimer);
+                slideTimer = null;
+            }
+        }
+
+        function startSlideshow() {
+            if (reduceMotion || slideTimer !== null || banner.matches(':hover') || banner.contains(document.activeElement)) return;
+            slideTimer = window.setInterval(function () {
+                showSlide(activeSlide + 1);
+            }, 5000);
+        }
+
+        dots.forEach(function (dot, i) {
+            dot.addEventListener('click', function () {
+                showSlide(i);
+            });
         });
-    });
+
+        banner.addEventListener('mouseenter', stopSlideshow);
+        banner.addEventListener('mouseleave', startSlideshow);
+        banner.addEventListener('focusin', stopSlideshow);
+        banner.addEventListener('focusout', function (event) {
+            if (!banner.contains(event.relatedTarget)) startSlideshow();
+        });
+
+        showSlide(0);
+        startSlideshow();
+    } else {
+        dots.forEach(function (dot) {
+            dot.addEventListener('click', function () {
+                dots.forEach(function (item) { item.classList.remove('active'); });
+                dot.classList.add('active');
+            });
+        });
+    }
 
     /* tap to reveal service overlays on touch devices */
     document.querySelectorAll('.section-img-secondary-container').forEach(function (card) {
