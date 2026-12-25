@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;600;700&display=swap">
     <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="InnerPages.css">
-    <link rel="stylesheet" href="testimonials.css">
+    <link rel="stylesheet" href="Testimonials.css">
 </head>
 <body id="top">
     <a class="skipLink" href="#mainContent">Skip to content</a>
@@ -257,60 +257,80 @@
     </main>
 
     <!-- ===== Contact ===== -->
-    <section id="contact" class="container contact-us">
-        <div class="locationMap">
-            <iframe
-                src="https://www.google.com/maps?q=Temple+Hill+Square,+DA1+5HY&output=embed"
-                title="Google Map showing Temple Hill Square DA1 5HY"
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-                allowfullscreen>
-            </iframe>
-        </div>
+    <section id="contact" class="contactSection">
+        <div class="container">
 
-        <div class="contact-us-info">
-            <div class="contact-us-header-container">
-                <div class="contact-us-header">
-                    <h2 class="section-primary-header">Contact Us</h2>
-                </div>
-                <div class="contact-us-phone-number">
-                    <a class="btn-contact" href="tel:01322879465">
-                        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
-                        <span>01322 879465</span>
-                    </a>
-                    <a class="btn-contact" href="tel:07845867944">
-                        <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
-                        <span>07845 867944</span>
-                    </a>
+            <div class="contactPanel contactIntro">
+                <span class="pillLabel">Contact Us</span>
+                <h2>Get in touch, let us know how we can help</h2>
+                <p class="contactLead">Get in touch and share your feedback with us! Whether it's a complaint, question, or suggestion, we value your input to enhance our service. Help us improve and provide better care for you by reaching out today.</p>
+
+                <div class="contactCards">
+                    <div class="contactCard">
+                        <span class="contactCard-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                        </span>
+                        <div class="contactCard-text">
+                            <span class="contactCard-label">Email Address</span>
+                            <a href="mailto:info@refined-care-services.co.uk">info@refined-care-services.co.uk</a>
+                        </div>
+                    </div>
+                    <div class="contactCard">
+                        <span class="contactCard-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>
+                        </span>
+                        <div class="contactCard-text">
+                            <span class="contactCard-label">Phone Number</span>
+                            <a href="tel:01322879465">01322 879465</a>
+                            <a href="tel:07845867944">07845 867944</a>
+                        </div>
+                    </div>
+                    <div class="contactCard">
+                        <span class="contactCard-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+                        </span>
+                        <div class="contactCard-text">
+                            <span class="contactCard-label">Our Office</span>
+                            <span class="contactCard-value">Temple Hill Square DA1 5HY</span>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <p class="section-primary-text contact-us-call-to-action">Get in touch and share your feedback with us! Whether it's a complaint, question, or suggestion, we value your input to enhance our service. Help us improve and provide better care for you by reaching out today.</p>
+            <div class="contactPanel contactBody">
+                <div class="contactMap">
+                    <iframe
+                        src="https://www.google.com/maps?q=Temple+Hill+Square,+DA1+5HY&amp;output=embed"
+                        title="Google Map showing Temple Hill Square DA1 5HY"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+                </div>
 
-            <!--
-                Form: currently handled in the browser only (see script at the bottom).
-                Point "action" at your own form handler / email service when you go live.
-            -->
-            <form id="enquiryForm" class="contact-us-form" action="#" method="post" data-demo-form novalidate>
-                <div class="field">
-                    <input type="text" id="QCName" name="CName" placeholder="Name" required autocomplete="name">
-                    <label for="QCName">Name</label>
-                </div>
-                <div class="field-row">
-                    <div class="field">
-                        <input type="email" id="QCEmail" name="CEmail" placeholder="Email" required autocomplete="email">
-                        <label for="QCEmail">Email</label>
+                <!--
+                    Form: currently handled in the browser only (see js/site.js).
+                    Point "action" at your own form handler / email service when you go live.
+                -->
+                <form id="enquiryForm" class="contactForm" action="#" method="post" data-demo-form novalidate>
+                    <div class="cField-row">
+                        <div class="cField">
+                            <label for="QCName">Your Name</label>
+                            <input type="text" id="QCName" name="CName" placeholder="Your name" required autocomplete="name">
+                        </div>
+                        <div class="cField">
+                            <label for="QCTelephone">Telephone</label>
+                            <input type="tel" id="QCTelephone" name="CTelephone" placeholder="Your telephone number" required autocomplete="tel">
+                        </div>
                     </div>
-                    <div class="field">
-                        <input type="tel" id="QCTelephone" name="CTelephone" placeholder="Telephone" required autocomplete="tel">
-                        <label for="QCTelephone">Telephone</label>
+                    <div class="cField">
+                        <label for="QCEmail">Email address</label>
+                        <input type="email" id="QCEmail" name="CEmail" placeholder="Your email address" required autocomplete="email">
                     </div>
-                </div>
-                <div class="field field-textarea">
-                    <textarea id="QCEnquiry" name="CEnquiry" rows="5" placeholder="Message" required></textarea>
-                    <label for="QCEnquiry">Message</label>
-                </div>
-                <div class="form-actions">
+                    <div class="cField cField-textarea">
+                        <label for="QCEnquiry">Message</label>
+                        <textarea id="QCEnquiry" name="CEnquiry" rows="5" placeholder="Write something...." required></textarea>
+                    </div>
                     <!-- Visual stand-in for the captcha. Replace with a real hCaptcha / reCAPTCHA widget + your own site key. -->
                     <label class="captcha-box">
                         <input type="checkbox" id="humanCheck" required>
@@ -319,9 +339,10 @@
                         <span class="captcha-brand"><b>hCaptcha</b><small>Privacy - Terms</small></span>
                     </label>
                     <button type="submit" class="btn-form-submit">Send →</button>
-                </div>
-                <p class="form-status" role="status" aria-live="polite"></p>
-            </form>
+                    <p class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
         </div>
     </section>
 
